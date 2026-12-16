@@ -63,7 +63,7 @@ ADD (125 + 8) = 133
 SUB (125 - 8) = 117  
 IMUL (125 * 8) = 1000 
 DIV (125 / 8) Quotient: 15, Remainder: 5
-Signed ADD (-37 + 8) = 29
+Signed ADD (-37 + 8) = -29
 
 ![Registers](registers.png)
 ![Memory](memory.png)
@@ -71,6 +71,6 @@ Signed ADD (-37 + 8) = 29
 1. Set up SASM: Open SASM and make sure the assembler is set to NASM and the target mode is x86-64 
 2. Open the source file: Open or paste(in new editor tab) "src/numeric_inspector.asm"
 3. Build and start debugging: Click Build to assemble the program without syntax errors, then click Debug to launch it under the debugger
-4. Inspect registers and memory: Set a breakpoint before "ret" through, then check the **Registers** pane, next step add your ".bss" variables to the **Memory** pane to verify the values.
+4. Inspect registers and memory: Set a breakpoint before "ret", then check the **Registers** pane, next step add your ".bss" variables to the **Memory** pane to verify the values.
 ## F. Reflection
 Working on this assignment in SASM helped me understand how different data sizes (db,dw,dd,dq), CPU registers, and memory actually work during program execution. The hardest part was keeping track of register sizes, using movzx properly, and remembering to clear rdx before div, as well as checking variables in the SASM memory window
