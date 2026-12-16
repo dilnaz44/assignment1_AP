@@ -65,8 +65,8 @@ IMUL (125 * 8) = 1000
 DIV (125 / 8) Quotient: 15, Remainder: 5
 Signed ADD (-37 + 8) = 29
 
-![Registers]()
-![Memory] ()
+![Registers](registers.png)
+![Memory] (memory.png)
 ## E. Instructions to Assemble and Run
 1. Set up SASM: Open SASM and make sure the assembler is set to NASM and the target mode is x86-64 
 2. Open the source file: Open or paste(in new editor tab) "src/numeric_inspector.asm"
